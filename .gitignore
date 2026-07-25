@@ -1,0 +1,12 @@
+# 浏览器会话 / 认证态 — 绝不提交
+*auth*.json
+*.cookies
+*.session
+state.json
+
+# 系统文件
+.DS_Store
+
+# 临时/草稿
+*.tmp
+scratchpad/
